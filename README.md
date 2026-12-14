@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://erastusarthur.web.app">
-    <img src="assets/banner.png" alt="Erastus Arthur, computer engineer. Building where hardware meets people." width="100%">
+    <img src="banner.png" alt="Erastus Arthur, computer engineer. Building where hardware meets people." width="100%">
   </a>
 </p>
 
